@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Data files (too large for git)
+data/records100/
+data/records500/
+data/ptbxl_database.csv
+*.dat
+*.hea
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# AI Models
+models/
+!models/.gitkeep
+*.h5

@@ -1,17 +1,20 @@
-# 🏥 ECG Viewer App
+# 🏥 ECG Viewer & AI Analyzer
 
-Ứng dụng web hiển thị và phân tích tín hiệu ECG dựa trên dataset PTB-XL.
+<p align="left">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-2.15-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dataset-PTB--XL-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" />
+</p>
 
-## 📋 Tính năng
+Ứng dụng web hiển thị và phân tích trí tuệ nhân tạo cho tín hiệu ECG dựa trên dataset PTB-XL của PhysioNet.
 
-- ✅ Hiển thị tín hiệu ECG với độ phân giải cao
-- ✅ Chọn và xem từng chuyển đạo (Lead) riêng biệt
-- ✅ Xem tất cả chuyển đạo cùng lúc
-- ✅ Lọc bản ghi theo tuổi, giới tính
-- ✅ Điều chỉnh khoảng thời gian hiển thị
-- ✅ Hiển thị thông tin bệnh nhân và chẩn đoán SCP
-- ✅ Giao diện responsive, dễ sử dụng
-- ✅ **Phân tích AI:** Tích hợp mô hình Deep Learning chẩn đoán tự động
+## 📋 Tính năng nổi bật
+
+- 📈 **Hiển thị đa kênh:** Xem toàn bộ 12 đạo trình hoặc từng kênh riêng lẻ.
+- 🚀 **Phân tích AI:** Tích hợp mô hình Deep Learning (CNN) chẩn đoán tự động.
+- 🔍 **Bộ lọc thông minh:** Tìm kiếm bản ghi theo độ tuổi, giới tính và mã bệnh.
+- 🛠 **Xử lý tín hiệu:** Tự động chuẩn hóa và phân đoạn tín hiệu cho AI.
 
 ## 🚀 Cài đặt & Chạy
 
